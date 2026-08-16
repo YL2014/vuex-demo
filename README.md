@@ -1,3 +1,5 @@
+
+
 ## 使用vue vuex vue-router vue-loader vue-resource 等开发的项目
 
 ### Building
@@ -5,7 +7,7 @@
 ``` bash 
 # install: 安装依赖
 npm install
-# watch: 开发
+# watch: 开发（端口 8080）
 npm run dev
 # build: 打包构建
 npm run build
